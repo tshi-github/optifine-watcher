@@ -1,0 +1,18 @@
+{
+  "name": "optifine-watcher",
+  "version": "1.0.0",
+  "description": "OptiFineの新バージョンが公開されたときにDiscordへ自動通知するBot。   GitHub Actionsで2時間ごとに自動チェックします。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check": "node check_optifine.js",
+    "start": "node check_optifine"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-html-parser": "^8.0.4"
+  },
+  "type": "module"
+}

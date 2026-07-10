@@ -1,0 +1,330 @@
+{
+  "26.1.2": [
+    "HD_U_K1_pre2",
+    "HD_U_K1_pre1"
+  ],
+  "1.21.11": [
+    "HD_U_J9",
+    "HD_U_J8"
+  ],
+  "1.21.10": [
+    "HD_U_J7_pre11",
+    "HD_U_J7_pre10",
+    "HD_U_J7_pre9"
+  ],
+  "1.21.9": [
+    "HD_U_J7_pre2",
+    "HD_U_J7_pre1"
+  ],
+  "1.21.8": [
+    "HD_U_J6_pre16",
+    "HD_U_J6_pre15",
+    "HD_U_J6_pre14",
+    "HD_U_J6_pre13"
+  ],
+  "1.21.7": [
+    "HD_U_J6_pre7",
+    "HD_U_J6_pre6",
+    "HD_U_J6_pre5"
+  ],
+  "1.21.6": [
+    "HD_U_J6_pre3",
+    "HD_U_J6_pre2",
+    "HD_U_J6_pre1"
+  ],
+  "1.21.4": [
+    "HD_U_J4_pre2",
+    "HD_U_J4_pre1",
+    "HD_U_J3"
+  ],
+  "1.21.3": [
+    "HD_U_J2"
+  ],
+  "1.21.1": [
+    "HD_U_J1"
+  ],
+  "1.21": [
+    "HD_U_J1_pre9",
+    "HD_U_J1_pre8",
+    "HD_U_J1_pre6"
+  ],
+  "1.20.6": [
+    "HD_U_J1_pre18",
+    "HD_U_J1_pre17",
+    "HD_U_I9_pre1"
+  ],
+  "1.20.4": [
+    "HD_U_I8_pre4",
+    "HD_U_I8_pre3",
+    "HD_U_I8_pre2",
+    "HD_U_I7"
+  ],
+  "1.20.2": [
+    "HD_U_I7_pre1"
+  ],
+  "1.20.1": [
+    "HD_U_I6",
+    "HD_U_I5"
+  ],
+  "1.20": [
+    "HD_U_I5_pre5",
+    "HD_U_I5_pre4"
+  ],
+  "1.19.4": [
+    "HD_U_I4",
+    "HD_U_I3"
+  ],
+  "1.19.3": [
+    "HD_U_I3"
+  ],
+  "1.19.2": [
+    "HD_U_I2",
+    "HD_U_I1",
+    "HD_U_H9"
+  ],
+  "1.19.1": [
+    "HD_U_H9"
+  ],
+  "1.19": [
+    "HD_U_H9",
+    "HD_U_H8"
+  ],
+  "1.18.2": [
+    "HD_U_H9",
+    "HD_U_H7",
+    "HD_U_H6"
+  ],
+  "1.18.1": [
+    "HD_U_H6",
+    "HD_U_H5",
+    "HD_U_H4"
+  ],
+  "1.18": [
+    "HD_U_H3"
+  ],
+  "1.17.1": [
+    "HD_U_H2_pre1",
+    "HD_U_H1",
+    "HD_U_G9"
+  ],
+  "1.17": [
+    "HD_U_G9_pre26",
+    "HD_U_G9_pre25"
+  ],
+  "1.16.5": [
+    "HD_U_G8",
+    "HD_U_G7",
+    "HD_U_G6"
+  ],
+  "1.16.4": [
+    "HD_U_G7",
+    "HD_U_G6",
+    "HD_U_G5"
+  ],
+  "1.16.3": [
+    "HD_U_G5",
+    "HD_U_G4",
+    "HD_U_G3"
+  ],
+  "1.16.2": [
+    "HD_U_G5",
+    "HD_U_G3"
+  ],
+  "1.16.1": [
+    "HD_U_G2"
+  ],
+  "1.15.2": [
+    "HD_U_G6"
+  ],
+  "1.14.4": [
+    "HD_U_G5",
+    "HD_U_F5",
+    "HD_U_F4",
+    "HD_U_F3",
+    "HD_U_F2"
+  ],
+  "1.14.3": [
+    "HD_U_F2",
+    "HD_U_F1"
+  ],
+  "1.14.2": [
+    "HD_U_F1"
+  ],
+  "1.13.2": [
+    "HD_U_G5",
+    "HD_U_F5",
+    "HD_U_E7",
+    "HD_U_E6",
+    "HD_U_E5",
+    "HD_U_E4"
+  ],
+  "1.13.1": [
+    "HD_U_E4",
+    "HD_U_E3"
+  ],
+  "1.13": [
+    "HD_U_E4"
+  ],
+  "1.12.2": [
+    "HD_U_G6_pre1",
+    "HD_U_G5",
+    "HD_U_F5",
+    "HD_U_F4",
+    "HD_U_E3",
+    "HD_U_E2",
+    "HD_U_E1",
+    "HD_U_D3",
+    "HD_U_D2",
+    "HD_U_D1",
+    "HD_U_C9",
+    "HD_U_C8",
+    "HD_U_C7",
+    "HD_U_C6",
+    "HD_U_C5"
+  ],
+  "1.12.1": [
+    "HD_U_G5",
+    "HD_U_F5",
+    "HD_U_C7",
+    "HD_U_C6",
+    "HD_U_C5"
+  ],
+  "1.12": [
+    "HD_U_G5",
+    "HD_U_F5",
+    "HD_U_C7",
+    "HD_U_C5",
+    "HD_U_C4",
+    "HD_U_C3",
+    "HD_U_C2"
+  ],
+  "1.11.2": [
+    "HD_U_G5",
+    "HD_U_F5",
+    "HD_U_C7",
+    "HD_U_C3",
+    "HD_U_C2",
+    "HD_U_C1",
+    "HD_U_B9",
+    "HD_U_B8",
+    "HD_U_B7",
+    "HD_U_B6",
+    "HD_U_B5"
+  ],
+  "1.11": [
+    "HD_U_G5",
+    "HD_U_F5",
+    "HD_U_C7",
+    "HD_U_C3",
+    "HD_U_B8",
+    "HD_U_B7",
+    "HD_U_B6",
+    "HD_U_B5",
+    "HD_U_B3",
+    "HD_U_B2",
+    "HD_U_B1"
+  ],
+  "1.10.2": [
+    "HD_U_I5",
+    "HD_U_H5",
+    "HD_U_E7",
+    "HD_U_E3",
+    "HD_U_D8",
+    "HD_U_D7",
+    "HD_U_D6",
+    "HD_U_D4",
+    "HD_U_D3",
+    "HD_U_D2",
+    "HD_U_D1",
+    "HD_U_C3",
+    "HD_U_C2",
+    "HD_U_C1"
+  ],
+  "1.10": [
+    "HD_U_I5",
+    "HD_U_H5",
+    "HD_U_E7",
+    "HD_U_E3",
+    "HD_U_D8",
+    "HD_U_D7",
+    "HD_U_C1",
+    "HD_U_B7",
+    "HD_U_B6"
+  ],
+  "1.9.4": [
+    "HD_U_I5",
+    "HD_U_H5",
+    "HD_U_E7",
+    "HD_U_E3",
+    "HD_U_D8",
+    "HD_U_D7",
+    "HD_U_B6",
+    "HD_U_B5",
+    "HD_U_B4"
+  ],
+  "1.9.2": [
+    "HD_U_E3",
+    "HD_U_D8",
+    "HD_U_D7",
+    "HD_U_B3",
+    "HD_U_B2",
+    "HD_U_B1"
+  ],
+  "1.9.0": [
+    "HD_U_I5",
+    "HD_U_H5",
+    "HD_U_E7",
+    "HD_U_E3",
+    "HD_U_D8",
+    "HD_U_D7",
+    "HD_U_B5",
+    "HD_U_B3",
+    "HD_U_B2",
+    "HD_U_B1"
+  ],
+  "1.8.9": [
+    "HD_U_M6_pre2",
+    "HD_U_M6_pre1",
+    "HD_U_M5",
+    "HD_U_L5",
+    "HD_U_I7",
+    "HD_U_I3",
+    "HD_U_H8",
+    "HD_U_H7",
+    "HD_U_H6",
+    "HD_U_H5"
+  ],
+  "1.8.8": [
+    "HD_U_I7",
+    "HD_U_I3",
+    "HD_U_H8",
+    "HD_U_H7",
+    "HD_U_H6",
+    "HD_U_H5"
+  ],
+  "1.8.0": [
+    "HD_U_I7",
+    "HD_U_I3",
+    "HD_U_H8",
+    "HD_U_H7",
+    "HD_U_H6",
+    "HD_U_H5"
+  ],
+  "1.7.10": [
+    "HD_U_E7",
+    "HD_U_E3",
+    "HD_U_D8",
+    "HD_U_D7",
+    "HD_U_D6",
+    "HD_U_D4",
+    "HD_U_D3"
+  ],
+  "1.7.2": [
+    "HD_U_F7",
+    "HD_U_F3",
+    "HD_U_E8",
+    "HD_U_E7",
+    "HD_U_E4",
+    "HD_U_E3"
+  ]
+}
